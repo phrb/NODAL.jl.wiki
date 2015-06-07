@@ -1,4 +1,4 @@
-## Tuning the cutoff for Sorting Algorithms
+### Tuning the cutoff for Sorting Algorithms
 ***
 This example is a little more complex. We will use a recursive implementation of the QuickSort algorithm, and an iterative implementation of the InsertionSort algorithm. Our configuration will have a single parameter, that controls at which input size QuickSort pass the job to InsertionSort. First, let's define the cost function:
 ```jl
