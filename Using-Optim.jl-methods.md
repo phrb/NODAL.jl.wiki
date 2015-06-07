@@ -1,4 +1,4 @@
-#### Using Optim.jl methods
+### Using Optim.jl methods
 ***
 Let's use the Simulated Annealing algorithm implemented in Optim.jl to optimize the Rosenbrock function. We will represent the problem as a ```Configuration``` with two ```NumberParameter```, which are ```Float64``` values constrained to an interval.
 ```jl
