@@ -6,6 +6,7 @@ This example is a little more complex. We will use a recursive implementation of
     A      = copy(args["array"])
     cutoff = config.value["cutoff"]
     @elapsed quicksort!(A, cutoff)
+end
 ```
 This function will be defined in every julia worker available, and it copies an array previously generated and sorts it with a cutoff value provided by a configuration. It then returns the time elapsed during sorting as the cost for this configuration. This allows the search techniques to search the space defined by our configuration.
 
