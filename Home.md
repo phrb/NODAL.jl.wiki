@@ -1,5 +1,7 @@
-![Logo](https://raw.githubusercontent.com/phrb/StochasticSearch.jl/master/img/stochasticsearchlogo.png)
+![Logo](https://raw.githubusercontent.com/phrb/StochasticSearch.jl/master/img/logo.png)
 [![Build Status](https://travis-ci.org/phrb/StochasticSearch.jl.svg?branch=master)](https://travis-ci.org/phrb/StochasticSearch.jl)
+[![GitHub version](https://badge.fury.io/gh/phrb%2FStochasticSearch.jl.svg)](https://badge.fury.io/gh/phrb%2FStochasticSearch.jl)
+[![Documentation Status](https://readthedocs.org/projects/stochasticsearchjl/badge/?version=latest)](http://stochasticsearchjl.readthedocs.org/en/latest/?badge=latest)
 [![StochasticSearch](http://pkg.julialang.org/badges/StochasticSearch_0.4.svg)](http://pkg.julialang.org/?pkg=StochasticSearch&ver=0.4)
 [![Coverage Status](https://coveralls.io/repos/phrb/StochasticSearch.jl/badge.svg?branch=master)](https://coveralls.io/r/phrb/StochasticSearch.jl?branch=master)
 
@@ -16,6 +18,11 @@ If you want the latest version, which may be unstable, run instead:
 ```jl
 Pkg.clone("StochasticSearch")
 ```
+
+### Documentation
+
+Please, refer to the [documentation](http://stochasticsearchjl.readthedocs.org/) for more information and examples.
+
 ===
 ### Example: The Rosenbrock Function
 The following is a very simple example, and you can find its source code [here](https://github.com/phrb/StochasticSearch.jl/blob/master/examples/rosenbrock/rosenbrock.jl). 
